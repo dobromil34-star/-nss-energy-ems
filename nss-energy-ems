@@ -1,0 +1,31 @@
+nss-energy-ems/
+│
+├── index.html
+├── dashboard.html
+├── scada.html
+├── devices.html
+├── battery.html
+├── settings.html
+│
+├── css/
+│   ├── style.css
+│   ├── dashboard.css
+│   ├── scada.css
+│
+├── js/
+│   ├── app.js
+│   ├── dashboard.js
+│   ├── scada.js
+│   ├── devices.js
+│   ├── modbus.js
+│   ├── mqtt.js
+│   └── api.js
+│
+├── assets/
+│   ├── icons/
+│   ├── images/
+│   └── logos/
+│
+├── manifest.json
+├── sw.js
+└── README.md
